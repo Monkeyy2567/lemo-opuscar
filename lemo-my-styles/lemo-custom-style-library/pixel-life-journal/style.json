@@ -1,0 +1,16 @@
+{
+  "slug": "pixel-life-journal",
+  "en": "Pixel Life Journal",
+  "cn": "像素生活日记",
+  "based_on": "pixel-rpg",
+  "borrows": [
+    "isometric-picture-book"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Integer-scale pixel rooms and quiet everyday actions, no game HUD unless necessary",
+  "line_cn": "像素生活日记：以像素角色扮演为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

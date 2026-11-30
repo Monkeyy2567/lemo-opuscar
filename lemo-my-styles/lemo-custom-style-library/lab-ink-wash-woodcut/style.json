@@ -1,0 +1,16 @@
+{
+  "slug": "lab-ink-wash-woodcut",
+  "en": "Ink Wash × Carve",
+  "cn": "水墨·木刻",
+  "based_on": "ink-wash",
+  "borrows": [
+    "woodcut"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep loaded brush marks on fibrous paper; wet bleed and dry bristle gaps; add a short carved hatch mask confined to one supporting surface. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "水墨·木刻：以水墨为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

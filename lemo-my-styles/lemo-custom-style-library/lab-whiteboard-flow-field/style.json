@@ -1,0 +1,16 @@
+{
+  "slug": "lab-whiteboard-flow-field",
+  "en": "Whiteboard × Stream",
+  "cn": "白板讲解·流线",
+  "based_on": "whiteboard",
+  "borrows": [
+    "flow-field"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep legible hand-drawn diagrams on clean board; add one coherent streamline group with fixed direction and bounded density. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "白板讲解·流线：以白板讲解为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

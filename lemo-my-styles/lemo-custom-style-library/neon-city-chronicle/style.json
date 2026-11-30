@@ -1,0 +1,17 @@
+{
+  "slug": "neon-city-chronicle",
+  "en": "Neon City Chronicle",
+  "cn": "霓虹城市纪事",
+  "based_on": "neon-tubes",
+  "borrows": [
+    "cel-anime-80s",
+    "flow-field"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Continuous mounted sign tubes and stepped street silhouettes; motion stays behind signs",
+  "line_cn": "霓虹城市纪事：以霓虹灯管为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

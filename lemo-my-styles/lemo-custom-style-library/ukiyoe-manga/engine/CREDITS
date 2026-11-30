@@ -1,0 +1,5 @@
+Ukiyo-e Manga Panels (ukiyoe-manga)
+Custom style based on Lemo-Opuscar `ukiyoe` (MIT / CC BY-NC 4.0) borrowing page grammar from `manga-panels`.
+All visual rendering and audio synthesis in `engine/` are 100% procedural Canvas 2D and Web Audio API code.
+Embedded Thai font: NST (Noto Sans Thai, SIL Open Font License 1.1).
+Embedded MP4 muxer: mp4-muxer (MIT License).

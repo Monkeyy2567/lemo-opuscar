@@ -1,0 +1,16 @@
+{
+  "slug": "retro-travel-cel",
+  "en": "Retro Travel Cel",
+  "cn": "复古旅行动画",
+  "based_on": "cel-anime-80s",
+  "borrows": [
+    "urban-sketch"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Painted urban backgrounds and stepped vehicle or traveler cels with quiet nostalgia",
+  "line_cn": "复古旅行动画：以复古赛璐璐为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

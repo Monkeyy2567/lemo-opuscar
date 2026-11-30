@@ -1,0 +1,16 @@
+{
+  "slug": "luxury-amber-glass",
+  "en": "Luxury Amber Glass",
+  "cn": "琥珀奢华玻璃",
+  "based_on": "glass-product",
+  "borrows": [
+    "art-deco"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Dark glass stage, amber strip reflections, stepped geometric framing and minimal copy",
+  "line_cn": "琥珀奢华玻璃：以玻璃产品为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

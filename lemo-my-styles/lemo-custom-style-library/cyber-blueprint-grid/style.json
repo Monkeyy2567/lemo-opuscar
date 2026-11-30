@@ -1,0 +1,17 @@
+{
+  "slug": "cyber-blueprint-grid",
+  "en": "Cyber Blueprint Grid",
+  "cn": "赛博蓝图网格",
+  "based_on": "blueprint",
+  "borrows": [
+    "neon-tubes",
+    "swiss-motion"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Dark engineering grid, selective neon signal paths and precise label hierarchy",
+  "line_cn": "赛博蓝图网格：以工程蓝图为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

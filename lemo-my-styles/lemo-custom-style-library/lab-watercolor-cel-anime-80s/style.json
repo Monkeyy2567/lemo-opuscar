@@ -1,0 +1,16 @@
+{
+  "slug": "lab-watercolor-cel-anime-80s",
+  "en": "Watercolor × Cel",
+  "cn": "水彩·赛璐璐",
+  "based_on": "watercolor",
+  "borrows": [
+    "cel-anime-80s"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep transparent overlapping strokes on warm paper; add stepped holds for one moving accent or silhouette, no character engine import. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "水彩·赛璐璐：以水彩为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

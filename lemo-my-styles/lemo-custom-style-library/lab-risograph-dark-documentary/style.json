@@ -1,0 +1,16 @@
+{
+  "slug": "lab-risograph-dark-documentary",
+  "en": "Riso Print × Scan",
+  "cn": "孔版印刷·扫描",
+  "based_on": "risograph",
+  "borrows": [
+    "dark-documentary"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep limited ink passes and imperfect registration on paper; add a restrained scan reveal that exposes existing marks, not fabricated evidence. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "孔版印刷·扫描：以孔版印刷为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

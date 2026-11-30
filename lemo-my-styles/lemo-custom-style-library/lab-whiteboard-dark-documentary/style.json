@@ -1,0 +1,20 @@
+{
+  "slug": "lab-whiteboard-dark-documentary",
+  "en": "Whiteboard × Scan",
+  "cn": "白板讲解·扫描",
+  "based_on": "whiteboard",
+  "borrows": [
+    "dark-documentary"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep legible hand-drawn diagrams on clean board; add a restrained scan reveal that exposes existing marks, not fabricated evidence. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "白板讲解·扫描：以白板讲解为技术基础的实验视觉风格。",
+  "library_version": "v1-demo-approved-2026-11-25",
+  "status": "approved",
+  "collection": "B",
+  "engine": "engine/lab-whiteboard-dark-documentary_demo_916.html",
+  "styleframe_engine": "engine/lab-whiteboard-dark-documentary_styleframe_916.html",
+  "demo": "test.mp4",
+  "approved": "2026-11-25"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "lab-iso-infographic-shadow-puppet",
+  "en": "Isometric Diagram × Shadow",
+  "cn": "等距信息图·影",
+  "based_on": "iso-infographic",
+  "borrows": [
+    "shadow-puppet"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep isometric modules with clear causal flow; add a clearly separate cast-silhouette layer made with the base medium. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "等距信息图·影：以等距信息图为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

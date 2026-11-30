@@ -1,0 +1,30 @@
+{
+  "slug": "thai-manga-line",
+  "en": "Thai Manga Line",
+  "th": "ลายเส้นมังงะไทย",
+  "cn": "泰式漫画线描",
+  "based_on": "manga-panels",
+  "borrows": [
+    "ipad-sketch",
+    "one-line"
+  ],
+  "size": "1080x1920",
+  "render_mode": "100% Canvas 2D + Web Audio (GPU WebCodecs single-file HTML)",
+  "created": "2026-11-29",
+  "status": "approved",
+  "line": "A manga page in brush-drawn chalk and gold on a black samut-thai book: sinthao zigzag gutters, ดอกดวง flower-sprinkle ground, Thai kanok ornament, tablet-sketch construction with offset colour blocks; Buddha images allowed under reverence rules.",
+  "line_th": "หน้ามังงะวาดด้วยชอล์กและทองบนสมุดไทยดำ คั่นช่องด้วยสินเทา ลายกนก/ลายเมฆ; A = เส้นเดียวลากข้ามช่อง, B = ดินสอ + บล็อกสีเหลื่อม",
+  "uses": [
+    "dhamma stories",
+    "Himmapan creatures",
+    "Thai legends"
+  ],
+  "engine": "engine/thai-manga-line_demo_mucalinda_916.html",
+  "approved": "2026-11-29",
+  "styleframe_approved": "2026-11-29",
+  "variant": "B (ipad-sketch) — brush line, ดอกดวง ground",
+  "styleframe_engine": "engine/thai-manga-line_styleframe_AB_916.html",
+  "demo": "engine/thai-manga-line_demo_mucalinda_916.html (34 s; export test.mp4 locally on GPU)",
+  "demo_topic": "มุจจลินทสูตร (ขุททกนิกาย อุทาน, Ud 2.1)",
+  "library_version": "v1-demo-approved-2026-11-29"
+}

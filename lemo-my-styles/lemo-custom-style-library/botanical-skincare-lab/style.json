@@ -1,0 +1,17 @@
+{
+  "slug": "botanical-skincare-lab",
+  "en": "Botanical Skincare Lab",
+  "cn": "植物护肤实验室",
+  "based_on": "glass-product",
+  "borrows": [
+    "watercolor",
+    "blueprint"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Clean glass vessels with botanical pigment silhouettes and separate factual annotation planes",
+  "line_cn": "植物护肤实验室：以玻璃产品为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}
