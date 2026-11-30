@@ -1,0 +1,17 @@
+{
+  "slug": "quick-hook-explainer",
+  "en": "Quick Hook Explainer",
+  "cn": "快速钩子讲解",
+  "based_on": "swiss-motion",
+  "borrows": [
+    "whiteboard",
+    "blueprint"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "One dominant visual question per composition; grid-based reveals and readable diagram labels",
+  "line_cn": "快速钩子讲解：以瑞士网格为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

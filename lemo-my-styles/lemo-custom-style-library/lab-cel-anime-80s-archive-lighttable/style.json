@@ -1,0 +1,16 @@
+{
+  "slug": "lab-cel-anime-80s-archive-lighttable",
+  "en": "Retro Cel × Archive",
+  "cn": "复古赛璐璐·档案",
+  "based_on": "cel-anime-80s",
+  "borrows": [
+    "archive-lighttable"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep stepped flat-color character cels against painted plates; add one clearly labeled document-like panel, fictional unless supplied and verified. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "复古赛璐璐·档案：以复古赛璐璐为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

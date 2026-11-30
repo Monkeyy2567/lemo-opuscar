@@ -1,0 +1,16 @@
+{
+  "slug": "lab-neon-tubes-lowpoly-island",
+  "en": "Neon Tubes × Facet",
+  "cn": "霓虹灯管·低多边形",
+  "based_on": "neon-tubes",
+  "borrows": [
+    "lowpoly-island"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep continuous illuminated tubes on dark surfaces; add a faceted polygon motif inside the base geometry, no new projection. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "霓虹灯管·低多边形：以霓虹灯管为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

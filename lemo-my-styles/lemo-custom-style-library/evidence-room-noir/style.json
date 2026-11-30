@@ -1,0 +1,16 @@
+{
+  "slug": "evidence-room-noir",
+  "en": "Evidence Room Noir",
+  "cn": "证据室黑色纪实",
+  "based_on": "dark-documentary",
+  "borrows": [
+    "archive-lighttable"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Controlled scans and backlit evidence planes; no invented evidence presented as real",
+  "line_cn": "证据室黑色纪实：以暗色调查为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

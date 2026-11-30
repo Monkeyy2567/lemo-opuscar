@@ -1,0 +1,17 @@
+{
+  "slug": "japanese-yokai-night",
+  "en": "Yokai Night Prints",
+  "cn": "妖怪夜版画",
+  "based_on": "ukiyoe",
+  "borrows": [
+    "paper-lantern",
+    "shadow-puppet"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Night woodblock palette with concealed silhouettes and paper-lantern pools of light; no gore",
+  "line_cn": "妖怪夜版画：以浮世绘为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

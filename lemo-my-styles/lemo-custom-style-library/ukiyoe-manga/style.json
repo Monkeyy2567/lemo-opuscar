@@ -1,0 +1,22 @@
+{
+  "slug": "ukiyoe-manga",
+  "en": "Ukiyo-e Manga Panels",
+  "th": "อุกิโยเอะ ช่องมังงะ",
+  "cn": "浮世绘漫画格",
+  "based_on": "ukiyoe",
+  "borrows": [
+    "manga-panels"
+  ],
+  "size": "1080x1920",
+  "render_mode": "100% Canvas 2D + Web Audio (GPU WebCodecs single-file HTML)",
+  "created": "2026-11-28",
+  "line": "Edo woodblock prints re-timed as a right-to-left vertical manga page: slanted ink gutters, 45-degree halftone screentones, frame-breaking crests with paper rims, and Thai brush SFX over traditional Japanese colour blocks.",
+  "line_cn": "浮世绘漫画格：以江户木版画为基底、借镜漫画分格与破格张力的竖屏手绘编码视觉风格。",
+  "library_version": "v1-demo-approved-2026-11-28",
+  "status": "approved",
+  "collection": "C",
+  "styleframe_approved": "2026-11-28",
+  "engine": "engine/ukiyoe-manga_demo_916.html",
+  "approved": "2026-11-28",
+  "demo": "test.mp4"
+}

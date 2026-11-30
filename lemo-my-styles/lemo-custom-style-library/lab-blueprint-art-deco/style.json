@@ -1,0 +1,16 @@
+{
+  "slug": "lab-blueprint-art-deco",
+  "en": "Blueprint × Deco",
+  "cn": "工程蓝图·装饰",
+  "based_on": "blueprint",
+  "borrows": [
+    "art-deco"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep technical linework, reference grid and measured construction; add one stepped geometric frame aligned to the existing composition. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "工程蓝图·装饰：以工程蓝图为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

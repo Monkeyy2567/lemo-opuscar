@@ -1,0 +1,16 @@
+{
+  "slug": "lab-iso-infographic-risograph",
+  "en": "Isometric Diagram × Riso",
+  "cn": "等距信息图·孔印",
+  "based_on": "iso-infographic",
+  "borrows": [
+    "risograph"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep isometric modules with clear causal flow; add a limited halftone or slight print registration mask in a secondary region. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "等距信息图·孔印：以等距信息图为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

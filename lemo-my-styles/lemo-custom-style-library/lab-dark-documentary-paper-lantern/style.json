@@ -1,0 +1,16 @@
+{
+  "slug": "lab-dark-documentary-paper-lantern",
+  "en": "Dark Survey × Lantern",
+  "cn": "暗色调查·灯",
+  "based_on": "dark-documentary",
+  "borrows": [
+    "paper-lantern"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep restrained investigative imagery and scan-based reveal; add a warm transmitted-light gradient behind an existing layer, not new geometry. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "暗色调查·灯：以暗色调查为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

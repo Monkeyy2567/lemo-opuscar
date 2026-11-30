@@ -1,0 +1,17 @@
+{
+  "slug": "memphis-social-comedy",
+  "en": "Memphis Social Comedy",
+  "cn": "孟菲斯社交喜剧",
+  "based_on": "memphis-diorama",
+  "borrows": [
+    "rubber-hose",
+    "swiss-motion"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Bold miniature sets, physical comic props and controlled typography; avoid pattern overload",
+  "line_cn": "孟菲斯社交喜剧：以孟菲斯微缩为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "cozy-miniature-tales",
+  "en": "Cozy Miniature Tales",
+  "cn": "温馨微缩故事",
+  "based_on": "isometric-picture-book",
+  "borrows": [
+    "tilt-shift",
+    "watercolor"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "One continuous miniature room with muted painted surfaces and selective focus, not floating diorama tiles",
+  "line_cn": "温馨微缩故事：以等距绘本为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

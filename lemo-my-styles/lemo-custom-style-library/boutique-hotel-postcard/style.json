@@ -1,0 +1,17 @@
+{
+  "slug": "boutique-hotel-postcard",
+  "en": "Boutique Hotel Postcard",
+  "cn": "精品酒店明信片",
+  "based_on": "urban-sketch",
+  "borrows": [
+    "art-deco",
+    "watercolor"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Architectural pen contours, selective washes and an understated geometric border",
+  "line_cn": "精品酒店明信片：以钢笔淡彩为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

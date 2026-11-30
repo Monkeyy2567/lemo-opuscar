@@ -1,0 +1,16 @@
+{
+  "slug": "lab-memphis-diorama-pixel-rpg",
+  "en": "Memphis Diorama × Pixel",
+  "cn": "孟菲斯微缩·像素",
+  "based_on": "memphis-diorama",
+  "borrows": [
+    "pixel-rpg"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep bold geometric patterns and miniature stage props; add a quantized stepped transition mask in integer screen cells, keeping the base art intact. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "孟菲斯微缩·像素：以孟菲斯微缩为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

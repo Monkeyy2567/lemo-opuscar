@@ -1,0 +1,1172 @@
+[
+  {
+    "slug": "thai-mythic-mural",
+    "en": "Thai Mythic Mural",
+    "cn": "泰式神话壁画",
+    "base": "gilded-illumination",
+    "borrows": [
+      "ukiyoe",
+      "paper-lantern"
+    ],
+    "th": "ตำนานไทย พญานาค และวรรณคดี ภาพจิตรกรรมทองแบบมีมิติ",
+    "rule": "Flat Thai-inspired ornamental friezes, indigo grounds and selective gold-leaf edges; keep mythical anatomy readable",
+    "move": "A gold glint follows a single naga-scale curve while flat pigment remains still",
+    "topic": "A mythical guardian watches a lotus open",
+    "collection": "A",
+    "id": "A01",
+    "palette": [
+      "#172638",
+      "#AA7940",
+      "#E7C66A",
+      "#F0E2C2"
+    ]
+  },
+  {
+    "slug": "sacred-lotus-light",
+    "en": "Sacred Lotus Light",
+    "cn": "圣莲之光",
+    "base": "paper-lantern",
+    "borrows": [
+      "gilded-illumination",
+      "firefly-pointillism"
+    ],
+    "th": "พุทธประวัติ เรื่องเล่าธรรมะ และความสงบ",
+    "rule": "Deep layered paper silhouettes with warm amber transmission and sparse halo points, no deity likeness required",
+    "move": "A backlight travels through concentric lotus-shaped paper layers",
+    "topic": "A lantern is carried across a quiet courtyard",
+    "collection": "A",
+    "id": "A02",
+    "palette": [
+      "#17243B",
+      "#4B6782",
+      "#F0C988",
+      "#EFE5CD"
+    ]
+  },
+  {
+    "slug": "zen-negative-space",
+    "en": "Zen Negative Space",
+    "cn": "禅意留白",
+    "base": "ink-wash",
+    "borrows": [
+      "firefly-pointillism"
+    ],
+    "th": "ปรัชญาเซ็น การปล่อยวาง และสมาธิ",
+    "rule": "Near-empty rice paper, one soft ink form, sparse light dots only in a reserved unpainted zone",
+    "move": "One stroke dissolves into unpainted space and a single point remains",
+    "topic": "A leaf floats past a stone",
+    "collection": "A",
+    "id": "A03",
+    "palette": [
+      "#E9DFC8",
+      "#252E32",
+      "#536A72",
+      "#B58C48"
+    ]
+  },
+  {
+    "slug": "moonlit-naga-cel",
+    "en": "Moonlit Naga Cel",
+    "cn": "月夜龙蛇动画",
+    "base": "cel-anime-80s",
+    "borrows": [
+      "gilded-illumination",
+      "flow-field"
+    ],
+    "th": "ตำนานพญานาคโทนแสงจันทร์ อนิเมะวาดด้วยโค้ด",
+    "rule": "Silver-blue stepped cels, one continuous serpent silhouette and ornamental crest; no realistic 3D promise",
+    "move": "A hard-edged highlight travels along a continuous curved serpent body",
+    "topic": "A serpent guardian surfaces beside a river",
+    "collection": "A",
+    "id": "A04",
+    "palette": [
+      "#17263D",
+      "#526B99",
+      "#ED9D77",
+      "#F5E4C9"
+    ]
+  },
+  {
+    "slug": "thai-shadow-chronicle",
+    "en": "Thai Shadow Chronicle",
+    "cn": "泰式皮影纪事",
+    "base": "shadow-puppet",
+    "borrows": [
+      "gilded-illumination"
+    ],
+    "th": "นิทานพื้นบ้านไทย การแสดงหนังเงา และประวัติศาสตร์",
+    "rule": "Carved amber hide, gold-inspired ornamental perforations and clearly hinged silhouettes",
+    "move": "Two silhouettes overlap and reveal a perforated motif",
+    "topic": "A traveler exchanges a lantern with a boatman",
+    "collection": "A",
+    "id": "A05",
+    "palette": [
+      "#201A24",
+      "#743D37",
+      "#DBA35C",
+      "#F0D9AC"
+    ]
+  },
+  {
+    "slug": "japanese-yokai-night",
+    "en": "Yokai Night Prints",
+    "cn": "妖怪夜版画",
+    "base": "ukiyoe",
+    "borrows": [
+      "paper-lantern",
+      "shadow-puppet"
+    ],
+    "th": "ภูตผีญี่ปุ่น เรื่องลึกลับ และตำนานโยไค",
+    "rule": "Night woodblock palette with concealed silhouettes and paper-lantern pools of light; no gore",
+    "move": "A registered dark block uncovers a hidden figure in mist",
+    "topic": "An umbrella spirit crosses an empty lane",
+    "collection": "A",
+    "id": "A06",
+    "palette": [
+      "#E7D5AB",
+      "#25465C",
+      "#AD4737",
+      "#77978C"
+    ]
+  },
+  {
+    "slug": "jianghu-ink-action",
+    "en": "Jianghu Ink Action",
+    "cn": "江湖水墨动作",
+    "base": "ink-wash",
+    "borrows": [
+      "cel-anime-80s"
+    ],
+    "th": "จอมยุทธ์จีน เรื่องผจญภัยและศิลปะการต่อสู้",
+    "rule": "Fast dry-brush gestures around held flat character silhouettes; negative space separates motion paths",
+    "move": "A dry brush arc connects two distinct held poses",
+    "topic": "A traveler leaps over a stream",
+    "collection": "A",
+    "id": "A07",
+    "palette": [
+      "#E9DFC8",
+      "#252E32",
+      "#536A72",
+      "#B58C48"
+    ],
+    "status": "validated",
+    "validated": "2026-11-25"
+  },
+  {
+    "slug": "cozy-miniature-tales",
+    "en": "Cozy Miniature Tales",
+    "cn": "温馨微缩故事",
+    "base": "isometric-picture-book",
+    "borrows": [
+      "tilt-shift",
+      "watercolor"
+    ],
+    "th": "ชีวิตประจำวัน ร้านกาแฟ และนิทานอบอุ่น",
+    "rule": "One continuous miniature room with muted painted surfaces and selective focus, not floating diorama tiles",
+    "move": "A small character crosses the room carrying a warm cup",
+    "topic": "A baker opens a neighborhood shop",
+    "collection": "A",
+    "id": "A08",
+    "palette": [
+      "#E9E4D8",
+      "#457B75",
+      "#CF8B66",
+      "#263746"
+    ]
+  },
+  {
+    "slug": "soft-wax-chibi",
+    "en": "Soft Wax Chibi",
+    "cn": "柔蜡Q版",
+    "base": "crayon-world",
+    "borrows": [
+      "rubber-hose"
+    ],
+    "th": "ตัวละคร SD คลิปตลกและนิทานสำหรับครอบครัว แบบ 3D stylized",
+    "rule": "Rounded wax-textured figures, oversized heads and gentle contact-aware squash; stable facial proportions",
+    "move": "A compact figure anticipates then rebounds on a visible contact point",
+    "topic": "A tiny mascot catches a falling apple",
+    "collection": "A",
+    "id": "A09",
+    "palette": [
+      "#F3E6C9",
+      "#7F9EAD",
+      "#D88868",
+      "#789A72"
+    ]
+  },
+  {
+    "slug": "cel-comedy-express",
+    "en": "Cel Comedy Express",
+    "cn": "赛璐璐喜剧快车",
+    "base": "cel-anime-80s",
+    "borrows": [
+      "rubber-hose",
+      "swiss-motion"
+    ],
+    "th": "การ์ตูนตลกและคลิปสั้นมุกเร็ว",
+    "rule": "Hard-shadow character cels with expressive held poses and restrained editorial typography",
+    "move": "A held reaction pose cuts to a geometrically aligned punchline panel",
+    "topic": "A clerk discovers a runaway receipt",
+    "collection": "A",
+    "id": "A10",
+    "palette": [
+      "#17263D",
+      "#526B99",
+      "#ED9D77",
+      "#F5E4C9"
+    ]
+  },
+  {
+    "slug": "luxury-amber-glass",
+    "en": "Luxury Amber Glass",
+    "cn": "琥珀奢华玻璃",
+    "base": "glass-product",
+    "borrows": [
+      "art-deco"
+    ],
+    "th": "โฆษณาสกินแคร์ น้ำหอม และสินค้าพรีเมียม",
+    "rule": "Dark glass stage, amber strip reflections, stepped geometric framing and minimal copy",
+    "move": "A moving reflection traces the product silhouette without hiding its label",
+    "topic": "A fictional perfume bottle rotates into light",
+    "collection": "A",
+    "id": "A11",
+    "palette": [
+      "#111B29",
+      "#86BFC6",
+      "#E2E5D8",
+      "#C8A36D"
+    ]
+  },
+  {
+    "slug": "boutique-hotel-postcard",
+    "en": "Boutique Hotel Postcard",
+    "cn": "精品酒店明信片",
+    "base": "urban-sketch",
+    "borrows": [
+      "art-deco",
+      "watercolor"
+    ],
+    "th": "โรงแรม รีสอร์ต และท่องเที่ยวแบบพรีเมียม",
+    "rule": "Architectural pen contours, selective washes and an understated geometric border",
+    "move": "A pen contour resolves into a warm architectural wash",
+    "topic": "A quiet hotel lobby comes to life",
+    "collection": "A",
+    "id": "A12",
+    "palette": [
+      "#F0E7D1",
+      "#465D66",
+      "#A67C60",
+      "#7D9F8B"
+    ]
+  },
+  {
+    "slug": "botanical-skincare-lab",
+    "en": "Botanical Skincare Lab",
+    "cn": "植物护肤实验室",
+    "base": "glass-product",
+    "borrows": [
+      "watercolor",
+      "blueprint"
+    ],
+    "th": "สกินแคร์และการอธิบายส่วนผสมโดยไม่กล่าวอ้างเกินจริง",
+    "rule": "Clean glass vessels with botanical pigment silhouettes and separate factual annotation planes",
+    "move": "A glass edge reveals a botanical silhouette beside a verified label",
+    "topic": "A fictional moisturizer displays its packaging and plant motif",
+    "collection": "A",
+    "id": "A13",
+    "palette": [
+      "#111B29",
+      "#86BFC6",
+      "#E2E5D8",
+      "#C8A36D"
+    ]
+  },
+  {
+    "slug": "editorial-product-grid",
+    "en": "Editorial Product Grid",
+    "cn": "编辑式产品网格",
+    "base": "swiss-motion",
+    "borrows": [
+      "glass-product"
+    ],
+    "th": "โฆษณาสินค้าและเปิดตัวแบรนด์",
+    "rule": "Strict editorial grid with one material-rendered hero object and clear typography",
+    "move": "A grid slot opens to a single product close-up",
+    "topic": "A reusable cup is introduced through three features",
+    "collection": "A",
+    "id": "A14",
+    "palette": [
+      "#F0EFE9",
+      "#22282D",
+      "#E04B38",
+      "#768896"
+    ]
+  },
+  {
+    "slug": "soft-data-studio",
+    "en": "Soft Data Studio",
+    "cn": "柔和数据工作室",
+    "base": "swiss-motion",
+    "borrows": [
+      "iso-infographic"
+    ],
+    "th": "ธุรกิจ การตลาด และรายงานตัวเลข",
+    "rule": "Quiet editorial grid with low-saturation data modules and a single accent for actual change",
+    "move": "A labeled chart expands into its underlying data module",
+    "topic": "Three fictional monthly sales values are compared",
+    "collection": "A",
+    "id": "A15",
+    "palette": [
+      "#F0EFE9",
+      "#22282D",
+      "#E04B38",
+      "#768896"
+    ]
+  },
+  {
+    "slug": "mechanical-exploded-story",
+    "en": "Mechanical Exploded Story",
+    "cn": "机械分解故事",
+    "base": "blueprint",
+    "borrows": [
+      "glass-product",
+      "iso-infographic"
+    ],
+    "th": "วิศวกรรม อุปกรณ์ และการอธิบายกลไก",
+    "rule": "Accurate linework with translucent material inserts and aligned part paths",
+    "move": "A component slides along its assembly axis while dimensions remain anchored",
+    "topic": "A simple hand-cranked gear pair is assembled",
+    "collection": "A",
+    "id": "A16",
+    "palette": [
+      "#122D49",
+      "#7BA5C4",
+      "#E9F2F4",
+      "#E3B76F"
+    ]
+  },
+  {
+    "slug": "cyber-blueprint-grid",
+    "en": "Cyber Blueprint Grid",
+    "cn": "赛博蓝图网格",
+    "base": "blueprint",
+    "borrows": [
+      "neon-tubes",
+      "swiss-motion"
+    ],
+    "th": "ระบบ IT เครือข่าย ซอฟต์แวร์ และความปลอดภัย",
+    "rule": "Dark engineering grid, selective neon signal paths and precise label hierarchy",
+    "move": "A signal travels along a verified connection without lighting unrelated edges",
+    "topic": "A schematic request moves through a mock web service",
+    "collection": "A",
+    "id": "A17",
+    "palette": [
+      "#122D49",
+      "#7BA5C4",
+      "#E9F2F4",
+      "#E3B76F"
+    ]
+  },
+  {
+    "slug": "micro-to-macro-flow",
+    "en": "Micro to Macro Flow",
+    "cn": "微观宏观流动",
+    "base": "flow-field",
+    "borrows": [
+      "blueprint"
+    ],
+    "th": "วิทยาศาสตร์และการอธิบายกระบวนการ",
+    "rule": "Coherent streamlines with explicit scale labels and diagram anchors; distinguish illustration from simulation",
+    "move": "A magnified field inset exposes local direction around an obstacle",
+    "topic": "An illustrative airflow field bends around a disk",
+    "collection": "A",
+    "id": "A18",
+    "palette": [
+      "#102D3D",
+      "#429A9F",
+      "#A5D0C1",
+      "#F0C47D"
+    ]
+  },
+  {
+    "slug": "historical-print-atlas",
+    "en": "Historical Print Atlas",
+    "cn": "历史版画图谱",
+    "base": "woodcut",
+    "borrows": [
+      "archive-lighttable",
+      "ukiyoe"
+    ],
+    "th": "ประวัติศาสตร์ โบราณสถาน และสารคดี",
+    "rule": "Carved ink scenes paired with clearly sourced archive plates; reconstruction marked visibly",
+    "move": "A print impression sits beside a labeled historical document position",
+    "topic": "A fictional ancient bridge is reconstructed as a print",
+    "collection": "A",
+    "id": "A19",
+    "palette": [
+      "#E7D9BA",
+      "#252826",
+      "#A14D38",
+      "#667B69"
+    ]
+  },
+  {
+    "slug": "evidence-room-noir",
+    "en": "Evidence Room Noir",
+    "cn": "证据室黑色纪实",
+    "base": "dark-documentary",
+    "borrows": [
+      "archive-lighttable"
+    ],
+    "th": "สารคดีสืบค้น ตรวจสอบข้อมูล และเรื่องลึกลับ",
+    "rule": "Controlled scans and backlit evidence planes; no invented evidence presented as real",
+    "move": "A scan uncovers a labeled section of a supplied document",
+    "topic": "A fictional library inventory discrepancy is investigated",
+    "collection": "A",
+    "id": "A20",
+    "palette": [
+      "#141B24",
+      "#4B687C",
+      "#C2D2D5",
+      "#D4A566"
+    ]
+  },
+  {
+    "slug": "retro-travel-cel",
+    "en": "Retro Travel Cel",
+    "cn": "复古旅行动画",
+    "base": "cel-anime-80s",
+    "borrows": [
+      "urban-sketch"
+    ],
+    "th": "ท่องเที่ยวญี่ปุ่น เมือง และเรื่องเล่าการเดินทาง",
+    "rule": "Painted urban backgrounds and stepped vehicle or traveler cels with quiet nostalgia",
+    "move": "A sliding city plate passes behind a held traveler pose",
+    "topic": "A commuter watches rain from a tram",
+    "collection": "A",
+    "id": "A21",
+    "palette": [
+      "#17263D",
+      "#526B99",
+      "#ED9D77",
+      "#F5E4C9"
+    ]
+  },
+  {
+    "slug": "paper-travel-world",
+    "en": "Paper Travel World",
+    "cn": "纸艺旅行世界",
+    "base": "paper-popup",
+    "borrows": [
+      "urban-sketch"
+    ],
+    "th": "ท่องเที่ยว แผนการเดินทาง และสถานที่สำคัญ",
+    "rule": "Paper hinges lift stylized landmark silhouettes with sketched detail; no invented geography",
+    "move": "A supported fold raises a landmark while its label stays fixed",
+    "topic": "Three fictional landmarks unfold on one page",
+    "collection": "A",
+    "id": "A22",
+    "palette": [
+      "#F1E3CF",
+      "#7EA3A2",
+      "#D68E7A",
+      "#43596B"
+    ],
+    "status": "approved",
+    "approved": "2026-11-25"
+  },
+  {
+    "slug": "neon-city-chronicle",
+    "en": "Neon City Chronicle",
+    "cn": "霓虹城市纪事",
+    "base": "neon-tubes",
+    "borrows": [
+      "cel-anime-80s",
+      "flow-field"
+    ],
+    "th": "เมืองกลางคืน เทคโนโลยี และดนตรีอิเล็กทรอนิกส์",
+    "rule": "Continuous mounted sign tubes and stepped street silhouettes; motion stays behind signs",
+    "move": "A continuous sign lights sequentially as a street silhouette passes",
+    "topic": "A night market powers up",
+    "collection": "A",
+    "id": "A23",
+    "palette": [
+      "#131D32",
+      "#37B8C1",
+      "#E66B93",
+      "#F2D083"
+    ]
+  },
+  {
+    "slug": "pixel-life-journal",
+    "en": "Pixel Life Journal",
+    "cn": "像素生活日记",
+    "base": "pixel-rpg",
+    "borrows": [
+      "isometric-picture-book"
+    ],
+    "th": "ชีวิตประจำวัน เกมและเรื่องสั้นเชิงปรัชญา",
+    "rule": "Integer-scale pixel rooms and quiet everyday actions, no game HUD unless necessary",
+    "move": "A sprite changes a room tile from inactive to lived-in",
+    "topic": "A character waters a plant before leaving home",
+    "collection": "A",
+    "id": "A24",
+    "palette": [
+      "#20243B",
+      "#627CA7",
+      "#8DBA77",
+      "#F4C779"
+    ]
+  },
+  {
+    "slug": "stained-glass-fables",
+    "en": "Stained Glass Fables",
+    "cn": "彩窗寓言",
+    "base": "stained-glass",
+    "borrows": [
+      "shadow-puppet"
+    ],
+    "th": "นิทาน寓言 ตำนาน และเรื่องเปรียบเปรย",
+    "rule": "Lead-bounded colored cells form figures with transmitted stage-like light",
+    "move": "A band of light crosses glass cells and changes their relative emphasis",
+    "topic": "Two birds appear on opposite sides of a window",
+    "collection": "A",
+    "id": "A25",
+    "palette": [
+      "#172D42",
+      "#347C8D",
+      "#C36350",
+      "#E3C46E"
+    ]
+  },
+  {
+    "slug": "living-watercolor-poetry",
+    "en": "Living Watercolor Poetry",
+    "cn": "流动水彩诗",
+    "base": "watercolor",
+    "borrows": [
+      "firefly-pointillism"
+    ],
+    "th": "บทกวี เพลงช้า และเรื่องเล่าอารมณ์ละเอียดอ่อน",
+    "rule": "Transparent washes with a handful of stable luminous points in blank paper areas",
+    "move": "A spreading wash reveals a quiet silhouette without cutting",
+    "topic": "A paper boat moves across a pale pond",
+    "collection": "A",
+    "id": "A26",
+    "palette": [
+      "#F1E8D4",
+      "#769C9E",
+      "#BC806E",
+      "#344D60"
+    ]
+  },
+  {
+    "slug": "miniature-process-factory",
+    "en": "Miniature Process Factory",
+    "cn": "微缩流程工厂",
+    "base": "iso-infographic",
+    "borrows": [
+      "tilt-shift",
+      "isometric-picture-book"
+    ],
+    "th": "ขั้นตอนผลิตสินค้า SOP และอธิบายบริการ",
+    "rule": "Readable isometric work stations with selective focus only on inactive regions",
+    "move": "A token moves between actual process nodes and triggers a state change",
+    "topic": "A fictional tea packing line fills a box",
+    "collection": "A",
+    "id": "A27",
+    "palette": [
+      "#EDF0E7",
+      "#3C817D",
+      "#E3A453",
+      "#253849"
+    ]
+  },
+  {
+    "slug": "quick-hook-explainer",
+    "en": "Quick Hook Explainer",
+    "cn": "快速钩子讲解",
+    "base": "swiss-motion",
+    "borrows": [
+      "whiteboard",
+      "blueprint"
+    ],
+    "th": "YouTube Shorts สาระความรู้ที่ต้องจับความสนใจเร็ว",
+    "rule": "One dominant visual question per composition; grid-based reveals and readable diagram labels",
+    "move": "A diagram slot expands from a surprising detail into its causal context",
+    "topic": "A visual puzzle explains why a lever balances",
+    "collection": "A",
+    "id": "A28",
+    "palette": [
+      "#F0EFE9",
+      "#22282D",
+      "#E04B38",
+      "#768896"
+    ]
+  },
+  {
+    "slug": "calm-learning-board",
+    "en": "Calm Learning Board",
+    "cn": "静心学习板",
+    "base": "whiteboard",
+    "borrows": [
+      "watercolor"
+    ],
+    "th": "สอนผู้ใหญ่ ผู้สูงอายุ และความรู้ทั่วไป",
+    "rule": "High-contrast drawing with large stable labels and a limited soft wash for grouping",
+    "move": "One hand-drawn link completes a simple relationship",
+    "topic": "Three everyday objects are sorted into useful groups",
+    "collection": "A",
+    "id": "A29",
+    "palette": [
+      "#F5F3E9",
+      "#26343B",
+      "#378B8B",
+      "#C65B45"
+    ]
+  },
+  {
+    "slug": "memphis-social-comedy",
+    "en": "Memphis Social Comedy",
+    "cn": "孟菲斯社交喜剧",
+    "base": "memphis-diorama",
+    "borrows": [
+      "rubber-hose",
+      "swiss-motion"
+    ],
+    "th": "คลิปโซเชียล กฎชุมชน และงานตลกสั้น",
+    "rule": "Bold miniature sets, physical comic props and controlled typography; avoid pattern overload",
+    "move": "A prop springs into a grid-aligned position with a visible rebound",
+    "topic": "A mascot discovers a comically oversized notification",
+    "collection": "A",
+    "id": "A30",
+    "palette": [
+      "#F4E6D6",
+      "#435E9B",
+      "#E88F72",
+      "#71B5A5"
+    ]
+  },
+  {
+    "slug": "lab-neon-tubes-lowpoly-island",
+    "en": "Neon Tubes × Facet",
+    "cn": "霓虹灯管·低多边形",
+    "base": "neon-tubes",
+    "borrows": [
+      "lowpoly-island"
+    ],
+    "th": "ทดลองผสม Neon Tubes กับ ลายเหลี่ยมโลว์โพลี โดยคงวัสดุและระบบภาพหลักของ Neon Tubes",
+    "rule": "Keep continuous illuminated tubes on dark surfaces; add a faceted polygon motif inside the base geometry, no new projection. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a faceted polygon motif inside the base geometry, no new projection only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Neon Tubes; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B01",
+    "palette": [
+      "#131D32",
+      "#37B8C1",
+      "#E66B93",
+      "#F2D083"
+    ]
+  },
+  {
+    "slug": "lab-cel-anime-80s-archive-lighttable",
+    "en": "Retro Cel × Archive",
+    "cn": "复古赛璐璐·档案",
+    "base": "cel-anime-80s",
+    "borrows": [
+      "archive-lighttable"
+    ],
+    "th": "ทดลองผสม Retro Cel กับ แผ่นเอกสารประกอบ โดยคงวัสดุและระบบภาพหลักของ Retro Cel",
+    "rule": "Keep stepped flat-color character cels against painted plates; add one clearly labeled document-like panel, fictional unless supplied and verified. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal one clearly labeled document-like panel, fictional unless supplied and verified only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Retro Cel; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B02",
+    "palette": [
+      "#17263D",
+      "#526B99",
+      "#ED9D77",
+      "#F5E4C9"
+    ]
+  },
+  {
+    "slug": "lab-memphis-diorama-pixel-rpg",
+    "en": "Memphis Diorama × Pixel",
+    "cn": "孟菲斯微缩·像素",
+    "base": "memphis-diorama",
+    "borrows": [
+      "pixel-rpg"
+    ],
+    "th": "ทดลองผสม Memphis Diorama กับ ทรานซิชันพิกเซล โดยคงวัสดุและระบบภาพหลักของ Memphis Diorama",
+    "rule": "Keep bold geometric patterns and miniature stage props; add a quantized stepped transition mask in integer screen cells, keeping the base art intact. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a quantized stepped transition mask in integer screen cells, keeping the base art intact only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Memphis Diorama; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B03",
+    "palette": [
+      "#F4E6D6",
+      "#435E9B",
+      "#E88F72",
+      "#71B5A5"
+    ]
+  },
+  {
+    "slug": "lab-blueprint-art-deco",
+    "en": "Blueprint × Deco",
+    "cn": "工程蓝图·装饰",
+    "base": "blueprint",
+    "borrows": [
+      "art-deco"
+    ],
+    "th": "ทดลองผสม Blueprint กับ กรอบเรขาคณิตอาร์ตเดโค โดยคงวัสดุและระบบภาพหลักของ Blueprint",
+    "rule": "Keep technical linework, reference grid and measured construction; add one stepped geometric frame aligned to the existing composition. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal one stepped geometric frame aligned to the existing composition only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Blueprint; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B05",
+    "palette": [
+      "#122D49",
+      "#7BA5C4",
+      "#E9F2F4",
+      "#E3B76F"
+    ]
+  },
+  {
+    "slug": "lab-watercolor-ink-wash",
+    "en": "Watercolor × Ink",
+    "cn": "水彩·墨",
+    "base": "watercolor",
+    "borrows": [
+      "ink-wash"
+    ],
+    "th": "ทดลองผสม Watercolor กับ ขอบหมึกแห้ง โดยคงวัสดุและระบบภาพหลักของ Watercolor",
+    "rule": "Keep transparent overlapping strokes on warm paper; add an irregular dry-brush edge mask, restricted to one secondary accent. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal an irregular dry-brush edge mask, restricted to one secondary accent only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Watercolor; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B06",
+    "palette": [
+      "#F1E8D4",
+      "#769C9E",
+      "#BC806E",
+      "#344D60"
+    ]
+  },
+  {
+    "slug": "lab-ink-wash-whiteboard",
+    "en": "Ink Wash × Note",
+    "cn": "水墨·注记",
+    "base": "ink-wash",
+    "borrows": [
+      "whiteboard"
+    ],
+    "th": "ทดลองผสม Ink Wash กับ โน้ตอธิบาย โดยคงวัสดุและระบบภาพหลักของ Ink Wash",
+    "rule": "Keep loaded brush marks on fibrous paper; wet bleed and dry bristle gaps; add one readable diagram annotation that appears by stroke or mask reveal. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal one readable diagram annotation that appears by stroke or mask reveal only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Ink Wash; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B09",
+    "palette": [
+      "#E9DFC8",
+      "#252E32",
+      "#536A72",
+      "#B58C48"
+    ]
+  },
+  {
+    "slug": "lab-whiteboard-dark-documentary",
+    "en": "Whiteboard × Scan",
+    "cn": "白板讲解·扫描",
+    "base": "whiteboard",
+    "borrows": [
+      "dark-documentary"
+    ],
+    "th": "ทดลองผสม Whiteboard กับ เอฟเฟกต์สแกน โดยคงวัสดุและระบบภาพหลักของ Whiteboard",
+    "rule": "Keep legible hand-drawn diagrams on clean board; add a restrained scan reveal that exposes existing marks, not fabricated evidence. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a restrained scan reveal that exposes existing marks, not fabricated evidence only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Whiteboard; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B10",
+    "palette": [
+      "#F5F3E9",
+      "#26343B",
+      "#378B8B",
+      "#C65B45"
+    ],
+    "status": "approved",
+    "approved": "2026-11-25"
+  },
+  {
+    "slug": "lab-memphis-diorama-blueprint",
+    "en": "Memphis Diorama × Draft",
+    "cn": "孟菲斯微缩·蓝图",
+    "base": "memphis-diorama",
+    "borrows": [
+      "blueprint"
+    ],
+    "th": "ทดลองผสม Memphis Diorama กับ เส้นร่างเทคนิค โดยคงวัสดุและระบบภาพหลักของ Memphis Diorama",
+    "rule": "Keep bold geometric patterns and miniature stage props; add a thin construction-line overlay with factual labels only. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a thin construction-line overlay with factual labels only only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Memphis Diorama; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B11",
+    "palette": [
+      "#F4E6D6",
+      "#435E9B",
+      "#E88F72",
+      "#71B5A5"
+    ]
+  },
+  {
+    "slug": "lab-watercolor-cel-anime-80s",
+    "en": "Watercolor × Cel",
+    "cn": "水彩·赛璐璐",
+    "base": "watercolor",
+    "borrows": [
+      "cel-anime-80s"
+    ],
+    "th": "ทดลองผสม Watercolor กับ จังหวะแอนิเมชันแบบเซล โดยคงวัสดุและระบบภาพหลักของ Watercolor",
+    "rule": "Keep transparent overlapping strokes on warm paper; add stepped holds for one moving accent or silhouette, no character engine import. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal stepped holds for one moving accent or silhouette, no character engine import only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Watercolor; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B12",
+    "palette": [
+      "#F1E8D4",
+      "#769C9E",
+      "#BC806E",
+      "#344D60"
+    ]
+  },
+  {
+    "slug": "lab-ink-wash-woodcut",
+    "en": "Ink Wash × Carve",
+    "cn": "水墨·木刻",
+    "base": "ink-wash",
+    "borrows": [
+      "woodcut"
+    ],
+    "th": "ทดลองผสม Ink Wash กับ ลายแกะไม้ โดยคงวัสดุและระบบภาพหลักของ Ink Wash",
+    "rule": "Keep loaded brush marks on fibrous paper; wet bleed and dry bristle gaps; add a short carved hatch mask confined to one supporting surface. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a short carved hatch mask confined to one supporting surface only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Ink Wash; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B13",
+    "palette": [
+      "#E9DFC8",
+      "#252E32",
+      "#536A72",
+      "#B58C48"
+    ]
+  },
+  {
+    "slug": "lab-firefly-pointillism-blueprint",
+    "en": "Firefly Field × Draft",
+    "cn": "萤火光点·蓝图",
+    "base": "firefly-pointillism",
+    "borrows": [
+      "blueprint"
+    ],
+    "th": "ทดลองผสม Firefly Field กับ เส้นร่างเทคนิค โดยคงวัสดุและระบบภาพหลักของ Firefly Field",
+    "rule": "Keep sparse luminous points building coherent silhouettes; add a thin construction-line overlay with factual labels only. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a thin construction-line overlay with factual labels only only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Firefly Field; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B14",
+    "palette": [
+      "#111F31",
+      "#517B86",
+      "#DFCB80",
+      "#A4D3CB"
+    ]
+  },
+  {
+    "slug": "lab-risograph-dark-documentary",
+    "en": "Riso Print × Scan",
+    "cn": "孔版印刷·扫描",
+    "base": "risograph",
+    "borrows": [
+      "dark-documentary"
+    ],
+    "th": "ทดลองผสม Riso Print กับ เอฟเฟกต์สแกน โดยคงวัสดุและระบบภาพหลักของ Riso Print",
+    "rule": "Keep limited ink passes and imperfect registration on paper; add a restrained scan reveal that exposes existing marks, not fabricated evidence. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a restrained scan reveal that exposes existing marks, not fabricated evidence only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Riso Print; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B15",
+    "palette": [
+      "#F5E7CF",
+      "#275A80",
+      "#D96858",
+      "#E4B24E"
+    ]
+  },
+  {
+    "slug": "lab-iso-infographic-shadow-puppet",
+    "en": "Isometric Diagram × Shadow",
+    "cn": "等距信息图·影",
+    "base": "iso-infographic",
+    "borrows": [
+      "shadow-puppet"
+    ],
+    "th": "ทดลองผสม Isometric Diagram กับ ชั้นเงาหุ่น โดยคงวัสดุและระบบภาพหลักของ Isometric Diagram",
+    "rule": "Keep isometric modules with clear causal flow; add a clearly separate cast-silhouette layer made with the base medium. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a clearly separate cast-silhouette layer made with the base medium only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Isometric Diagram; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B16",
+    "palette": [
+      "#EDF0E7",
+      "#3C817D",
+      "#E3A453",
+      "#253849"
+    ]
+  },
+  {
+    "slug": "lab-whiteboard-ukiyoe",
+    "en": "Whiteboard × Block",
+    "cn": "白板讲解·版",
+    "base": "whiteboard",
+    "borrows": [
+      "ukiyoe"
+    ],
+    "th": "ทดลองผสม Whiteboard กับ แถบสีแบบภาพพิมพ์ โดยคงวัสดุและระบบภาพหลักของ Whiteboard",
+    "rule": "Keep legible hand-drawn diagrams on clean board; add a restrained print-inspired band of flat color, clipped to existing shapes. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a restrained print-inspired band of flat color, clipped to existing shapes only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Whiteboard; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B17",
+    "palette": [
+      "#F5F3E9",
+      "#26343B",
+      "#378B8B",
+      "#C65B45"
+    ]
+  },
+  {
+    "slug": "lab-memphis-diorama-neon-tubes",
+    "en": "Memphis Diorama × Neon",
+    "cn": "孟菲斯微缩·霓虹",
+    "base": "memphis-diorama",
+    "borrows": [
+      "neon-tubes"
+    ],
+    "th": "ทดลองผสม Memphis Diorama กับ เส้นแสงนีออน โดยคงวัสดุและระบบภาพหลักของ Memphis Diorama",
+    "rule": "Keep bold geometric patterns and miniature stage props; add one connected luminous path or a matte equivalent if glow conflicts with the base. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal one connected luminous path or a matte equivalent if glow conflicts with the base only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Memphis Diorama; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B19",
+    "palette": [
+      "#F4E6D6",
+      "#435E9B",
+      "#E88F72",
+      "#71B5A5"
+    ]
+  },
+  {
+    "slug": "lab-isometric-picture-book-stained-glass",
+    "en": "Isometric Story × Mosaic",
+    "cn": "等距绘本·彩窗",
+    "base": "isometric-picture-book",
+    "borrows": [
+      "stained-glass"
+    ],
+    "th": "ทดลองผสม Isometric Story กับ ลายกระจกสี โดยคงวัสดุและระบบภาพหลักของ Isometric Story",
+    "rule": "Keep continuous isometric environment with small articulated figures; add one lead-like segmented color motif inside an existing bounded shape. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal one lead-like segmented color motif inside an existing bounded shape only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Isometric Story; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B24",
+    "palette": [
+      "#E9E4D8",
+      "#457B75",
+      "#CF8B66",
+      "#263746"
+    ]
+  },
+  {
+    "slug": "lab-neon-tubes-archive-lighttable",
+    "en": "Neon Tubes × Archive",
+    "cn": "霓虹灯管·档案",
+    "base": "neon-tubes",
+    "borrows": [
+      "archive-lighttable"
+    ],
+    "th": "ทดลองผสม Neon Tubes กับ แผ่นเอกสารประกอบ โดยคงวัสดุและระบบภาพหลักของ Neon Tubes",
+    "rule": "Keep continuous illuminated tubes on dark surfaces; add one clearly labeled document-like panel, fictional unless supplied and verified. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal one clearly labeled document-like panel, fictional unless supplied and verified only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Neon Tubes; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B25",
+    "palette": [
+      "#131D32",
+      "#37B8C1",
+      "#E66B93",
+      "#F2D083"
+    ]
+  },
+  {
+    "slug": "lab-watercolor-blueprint",
+    "en": "Watercolor × Draft",
+    "cn": "水彩·蓝图",
+    "base": "watercolor",
+    "borrows": [
+      "blueprint"
+    ],
+    "th": "ทดลองผสม Watercolor กับ เส้นร่างเทคนิค โดยคงวัสดุและระบบภาพหลักของ Watercolor",
+    "rule": "Keep transparent overlapping strokes on warm paper; add a thin construction-line overlay with factual labels only. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a thin construction-line overlay with factual labels only only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Watercolor; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B26",
+    "palette": [
+      "#F1E8D4",
+      "#769C9E",
+      "#BC806E",
+      "#344D60"
+    ]
+  },
+  {
+    "slug": "lab-whiteboard-flow-field",
+    "en": "Whiteboard × Stream",
+    "cn": "白板讲解·流线",
+    "base": "whiteboard",
+    "borrows": [
+      "flow-field"
+    ],
+    "th": "ทดลองผสม Whiteboard กับ เส้นการไหล โดยคงวัสดุและระบบภาพหลักของ Whiteboard",
+    "rule": "Keep legible hand-drawn diagrams on clean board; add one coherent streamline group with fixed direction and bounded density. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal one coherent streamline group with fixed direction and bounded density only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Whiteboard; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B27",
+    "palette": [
+      "#F5F3E9",
+      "#26343B",
+      "#378B8B",
+      "#C65B45"
+    ]
+  },
+  {
+    "slug": "lab-iso-infographic-risograph",
+    "en": "Isometric Diagram × Riso",
+    "cn": "等距信息图·孔印",
+    "base": "iso-infographic",
+    "borrows": [
+      "risograph"
+    ],
+    "th": "ทดลองผสม Isometric Diagram กับ ลายพิมพ์ริโซกราฟ โดยคงวัสดุและระบบภาพหลักของ Isometric Diagram",
+    "rule": "Keep isometric modules with clear causal flow; add a limited halftone or slight print registration mask in a secondary region. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a limited halftone or slight print registration mask in a secondary region only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Isometric Diagram; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B29",
+    "palette": [
+      "#EDF0E7",
+      "#3C817D",
+      "#E3A453",
+      "#253849"
+    ]
+  },
+  {
+    "slug": "lab-dark-documentary-paper-lantern",
+    "en": "Dark Survey × Lantern",
+    "cn": "暗色调查·灯",
+    "base": "dark-documentary",
+    "borrows": [
+      "paper-lantern"
+    ],
+    "th": "ทดลองผสม Dark Survey กับ แสงโคมจากด้านหลัง โดยคงวัสดุและระบบภาพหลักของ Dark Survey",
+    "rule": "Keep restrained investigative imagery and scan-based reveal; add a warm transmitted-light gradient behind an existing layer, not new geometry. The borrowed layer must be removable without breaking the base composition.",
+    "move": "First establish the base form; reveal a warm transmitted-light gradient behind an existing layer, not new geometry only after the main form is readable",
+    "topic": "A small signal guides a traveler toward a visible destination (adapt the subject to Dark Survey; no borrowed demo plot)",
+    "collection": "B",
+    "id": "B30",
+    "palette": [
+      "#141B24",
+      "#4B687C",
+      "#C2D2D5",
+      "#D4A566"
+    ]
+  },
+  {
+    "slug": "temple-mural-revival",
+    "en": "Temple Mural Revival",
+    "cn": "寺院壁画复光",
+    "th_name": "จิตรกรรมฝาผนัง แสงคืนชีวิต",
+    "base": "gilded-illumination",
+    "borrows": [
+      "printed-long-take",
+      "archive-lighttable"
+    ],
+    "th": "พุทธประวัติ ชาดก และเรื่องเล่าเป็นฉากบนผนังวัด",
+    "rule": "An aged Thai temple wall in a dark hall comes back to life where a lamp passes, in mural-craft order",
+    "move": "Light brings it back: red-chalk sketch, earth pigments, gold leaf, then the final outline (ตัดเส้น)",
+    "topic": "The Bodhi tree: just after the Awakening",
+    "collection": "C",
+    "id": "C01",
+    "palette": [
+      "#9B3A25",
+      "#C4933F",
+      "#E7D8B8",
+      "#211A15"
+    ],
+    "modes": [
+      "symbol",
+      "figure"
+    ],
+    "status": "approved",
+    "approved": "2026-11-28"
+  },
+  {
+    "slug": "ukiyoe-manga",
+    "en": "Ukiyo-e Manga Panels",
+    "cn": "浮世绘漫画格",
+    "th_name": "อุกิโยเอะ ช่องมังงะ",
+    "base": "ukiyoe",
+    "borrows": [
+      "manga-panels"
+    ],
+    "th": "ตำนาน/เรื่องผีญี่ปุ่นเล่าเป็นหน้ามังงะแนวตั้ง",
+    "rule": "Edo woodblock prints re-timed as a right-to-left vertical manga page: slanted ink gutters, 45-degree screentones, frame-breaking crests with paper rims",
+    "move": "Break the frame: the focal subject crosses a panel border with a washi halo",
+    "topic": "A shrine wind-bell on a stormy night",
+    "collection": "C",
+    "id": "C02",
+    "palette": [
+      "#EEE2C6",
+      "#231F1C",
+      "#1F3B5C",
+      "#B8322A"
+    ],
+    "status": "approved",
+    "approved": "2026-11-28"
+  },
+  {
+    "slug": "thai-manga-line",
+    "en": "Thai Manga Line",
+    "cn": "泰式漫画线描",
+    "th_name": "ลายเส้นมังงะไทย",
+    "base": "manga-panels",
+    "borrows": [
+      "ipad-sketch",
+      "one-line"
+    ],
+    "th": "ธรรมะ สัตว์หิมพานต์ และตำนานไทย เล่าเป็นหน้ามังงะบนสมุดไทยดำ",
+    "rule": "A manga page in brush-drawn chalk and gold on a black samut-thai book: sinthao zigzag gutters, ดอกดวง flower-sprinkle ground, Thai kanok ornament; Buddha images allowed under reverence rules (STYLE.md §12)",
+    "move": "Re-colour a block: the brush line stays while its offset colour block changes (variant B)",
+    "topic": "มุจจลินทสูตร",
+    "collection": "C",
+    "id": "C03",
+    "palette": [
+      "#15120F",
+      "#ECE4D2",
+      "#D9AA4C",
+      "#B4432C"
+    ],
+    "status": "approved",
+    "approved": "2026-11-29"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "slug": "soft-data-studio",
+  "en": "Soft Data Studio",
+  "cn": "柔和数据工作室",
+  "based_on": "swiss-motion",
+  "borrows": [
+    "iso-infographic"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Quiet editorial grid with low-saturation data modules and a single accent for actual change",
+  "line_cn": "柔和数据工作室：以瑞士网格为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

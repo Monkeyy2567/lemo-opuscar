@@ -1,0 +1,27 @@
+{
+  "slug": "temple-mural-revival",
+  "en": "Temple Mural Revival",
+  "th": "จิตรกรรมฝาผนัง แสงคืนชีวิต",
+  "cn": "寺院壁画复光",
+  "based_on": "gilded-illumination",
+  "borrows": [
+    "printed-long-take",
+    "archive-lighttable"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-28",
+  "line": "An aged Thai temple wall in a dark hall comes back to life where a lamp passes, in mural-craft order: red-chalk sketch, earth pigments, gold leaf, final outline",
+  "line_cn": "寺院壁画复光：灯光经过之处，旧壁画按画师工序重现。",
+  "library_version": "v1-demo-approved-2026-11-28",
+  "status": "approved",
+  "collection": "C",
+  "modes": [
+    "symbol",
+    "figure"
+  ],
+  "palette": "ayutthaya",
+  "styleframe_approved": "2026-11-28",
+  "engine": "engine/temple-mural-revival_demo_916.html",
+  "approved": "2026-11-28",
+  "demo": "test.mp4"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "historical-print-atlas",
+  "en": "Historical Print Atlas",
+  "cn": "历史版画图谱",
+  "based_on": "woodcut",
+  "borrows": [
+    "archive-lighttable",
+    "ukiyoe"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Carved ink scenes paired with clearly sourced archive plates; reconstruction marked visibly",
+  "line_cn": "历史版画图谱：以木刻为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "jianghu-ink-action",
+  "en": "Jianghu Ink Action",
+  "cn": "江湖水墨动作",
+  "based_on": "ink-wash",
+  "borrows": [
+    "cel-anime-80s"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Fast dry-brush gestures around held flat character silhouettes; negative space separates motion paths",
+  "line_cn": "江湖水墨动作：以水墨为技术基础的实验视觉风格。",
+  "library_version": "939effc",
+  "status": "validated",
+  "collection": "A",
+  "validated": "2026-11-25",
+  "demo": "demo/ (Oghataranasutta v2, 59.9 s, rendered on GPU)"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "lab-watercolor-blueprint",
+  "en": "Watercolor × Draft",
+  "cn": "水彩·蓝图",
+  "based_on": "watercolor",
+  "borrows": [
+    "blueprint"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep transparent overlapping strokes on warm paper; add a thin construction-line overlay with factual labels only. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "水彩·蓝图：以水彩为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

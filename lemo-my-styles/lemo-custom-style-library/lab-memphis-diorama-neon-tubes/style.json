@@ -1,0 +1,16 @@
+{
+  "slug": "lab-memphis-diorama-neon-tubes",
+  "en": "Memphis Diorama × Neon",
+  "cn": "孟菲斯微缩·霓虹",
+  "based_on": "memphis-diorama",
+  "borrows": [
+    "neon-tubes"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep bold geometric patterns and miniature stage props; add one connected luminous path or a matte equivalent if glow conflicts with the base. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "孟菲斯微缩·霓虹：以孟菲斯微缩为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

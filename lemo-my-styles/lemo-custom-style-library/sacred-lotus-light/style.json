@@ -1,0 +1,20 @@
+{
+  "slug": "sacred-lotus-light",
+  "en": "Sacred Lotus Light",
+  "cn": "圣莲之光",
+  "based_on": "paper-lantern",
+  "borrows": [
+    "gilded-illumination",
+    "firefly-pointillism"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Deep layered paper silhouettes with warm amber transmission and sparse halo points, no deity likeness required",
+  "line_cn": "圣莲之光：以纸雕灯影为技术基础的实验视觉风格。",
+  "library_version": "v1-demo-approved-2026-11-25",
+  "status": "approved",
+  "collection": "A",
+  "engine": "engine/sacred-lotus-light_demo_916.html",
+  "demo": "test.mp4",
+  "approved": "2026-11-25"
+}

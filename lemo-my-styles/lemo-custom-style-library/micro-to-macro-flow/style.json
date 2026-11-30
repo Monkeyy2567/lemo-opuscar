@@ -1,0 +1,16 @@
+{
+  "slug": "micro-to-macro-flow",
+  "en": "Micro to Macro Flow",
+  "cn": "微观宏观流动",
+  "based_on": "flow-field",
+  "borrows": [
+    "blueprint"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Coherent streamlines with explicit scale labels and diagram anchors; distinguish illustration from simulation",
+  "line_cn": "微观宏观流动：以流场线条为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

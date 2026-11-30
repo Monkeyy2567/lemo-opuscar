@@ -1,0 +1,16 @@
+{
+  "slug": "lab-firefly-pointillism-blueprint",
+  "en": "Firefly Field × Draft",
+  "cn": "萤火光点·蓝图",
+  "based_on": "firefly-pointillism",
+  "borrows": [
+    "blueprint"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Keep sparse luminous points building coherent silhouettes; add a thin construction-line overlay with factual labels only. The borrowed layer must be removable without breaking the base composition.",
+  "line_cn": "萤火光点·蓝图：以萤火光点为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "B"
+}

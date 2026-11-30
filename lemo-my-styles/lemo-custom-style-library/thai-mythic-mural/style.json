@@ -1,0 +1,17 @@
+{
+  "slug": "thai-mythic-mural",
+  "en": "Thai Mythic Mural",
+  "cn": "泰式神话壁画",
+  "based_on": "gilded-illumination",
+  "borrows": [
+    "ukiyoe",
+    "paper-lantern"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Flat Thai-inspired ornamental friezes, indigo grounds and selective gold-leaf edges; keep mythical anatomy readable",
+  "line_cn": "泰式神话壁画：以金箔彩绘为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

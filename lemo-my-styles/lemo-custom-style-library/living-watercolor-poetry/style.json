@@ -1,0 +1,16 @@
+{
+  "slug": "living-watercolor-poetry",
+  "en": "Living Watercolor Poetry",
+  "cn": "流动水彩诗",
+  "based_on": "watercolor",
+  "borrows": [
+    "firefly-pointillism"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Transparent washes with a handful of stable luminous points in blank paper areas",
+  "line_cn": "流动水彩诗：以水彩为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

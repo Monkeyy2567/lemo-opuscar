@@ -1,0 +1,17 @@
+{
+  "slug": "miniature-process-factory",
+  "en": "Miniature Process Factory",
+  "cn": "微缩流程工厂",
+  "based_on": "iso-infographic",
+  "borrows": [
+    "tilt-shift",
+    "isometric-picture-book"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Readable isometric work stations with selective focus only on inactive regions",
+  "line_cn": "微缩流程工厂：以等距信息图为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}

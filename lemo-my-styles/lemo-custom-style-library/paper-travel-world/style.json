@@ -1,0 +1,20 @@
+{
+  "slug": "paper-travel-world",
+  "en": "Paper Travel World",
+  "cn": "纸艺旅行世界",
+  "based_on": "paper-popup",
+  "borrows": [
+    "urban-sketch"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Paper hinges lift stylized landmark silhouettes with sketched detail; no invented geography",
+  "line_cn": "纸艺旅行世界：以立体纸书为技术基础的实验视觉风格。",
+  "library_version": "v1-demo-approved-2026-11-25",
+  "status": "approved",
+  "collection": "A",
+  "engine": "engine/paper-travel-world_demo_916.html",
+  "styleframe_engine": "engine/paper-travel-world_styleframe_916.html",
+  "demo": "test.mp4",
+  "approved": "2026-11-25"
+}

@@ -1,0 +1,16 @@
+Jianghu Ink Action - demo (Oghataranasutta v2)
+
+Code
+- Brush engine (centreline x pressure x bristles, wet/dry layers, paper tooth) adapted from Lemo-Opuscar styles/ink-wash/demo/ink.js and comp.js,
+  Lemo-Opuscar by Lemomo (LemoLab), https://github.com/lemomo-ai/lemo-opuscar - MIT licence (code). Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab.
+- mp4-muxer (embedded by tools/build.py) - MIT.
+Fonts
+- Prompt (OFL) embedded by tools/build.py.
+Audio
+- Narration: ElevenLabs, voice "Dream - Warm Thai Narrator", model eleven_v4, one take (voice_v2.mp3), generated on the owner's own account.
+- Score: synthesised in code (sine plucks, soft flute, brush noise, room air). No third-party music.
+Pictures
+- All drawn by code (no external images). Paper texture is procedural.
+Text sources
+- Sutta: Oghataranasutta, Tipitaka (Royal Thai edition) vol. 15 items 1-3.
+- Commentary: Saratthappakasini (Samyuttanikaya commentary) Siam Rath edition vol. 10 pp. 22-26. Paraphrased and labelled on screen.

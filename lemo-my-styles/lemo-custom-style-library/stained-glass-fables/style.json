@@ -1,0 +1,16 @@
+{
+  "slug": "stained-glass-fables",
+  "en": "Stained Glass Fables",
+  "cn": "彩窗寓言",
+  "based_on": "stained-glass",
+  "borrows": [
+    "shadow-puppet"
+  ],
+  "size": "1080x1920",
+  "created": "2026-11-25",
+  "line": "Lead-bounded colored cells form figures with transmitted stage-like light",
+  "line_cn": "彩窗寓言：以彩色玻璃为技术基础的实验视觉风格。",
+  "library_version": "unverified-draft",
+  "status": "draft-unrendered",
+  "collection": "A"
+}
